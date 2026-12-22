@@ -78,9 +78,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -5246,17 +5246,17 @@ Exact Born Distribution | Exact Global MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54970379
 TEST       | NLL 16.54896607
-NEXT       | 01 07 10 13 15 18 31
+NEXT       | 01 x 10 y 15 z 31
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54854427
 TEST       | NLL 16.54902344
-NEXT       | 10 12 16 17 24 29 31
+NEXT       | 10 x 16 y 24 z 31
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.55129279
 TEST       | NLL 16.54750745
-NEXT       | 01 07 10 13 15 18 31
+NEXT       | 01 x 10 y 15 z 31
 
 PROVERA ISTOG NEXT REZULTATA
 loto7_4740_k101.csv
